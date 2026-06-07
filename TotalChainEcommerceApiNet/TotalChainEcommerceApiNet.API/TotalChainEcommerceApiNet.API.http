@@ -1,0 +1,6 @@
+@TotalChainEcommerceApiNet.API_HostAddress = http://localhost:5160
+
+GET {{TotalChainEcommerceApiNet.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
